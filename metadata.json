@@ -1,0 +1,7 @@
+{
+  "name": "Green Energy Christmas",
+  "description": "A high-fidelity cinematic 3D experience featuring a volumetric particle Christmas tree, emerald energy rings, and ambient snow, rendered with custom GLSL shaders and post-processing. Now with hand gesture control.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
